@@ -1,0 +1,6 @@
+#quito la carpeta bin
+bin/
+#quito cualquier archivo que empiece por .
+.*
+#quito la carpeta .settings
+.settings/
